@@ -30,7 +30,7 @@ That commit also includes some minor manual edits that are not important for thi
 
 At this stage, the `GunTestFacility` class defines only one region - a 10x10x10 cm3 box located in the centre of the coordinate system. Located it in Flair and note that this region is called `GTFHall` as shown in [this screenshot](https://github.com/kbat/comblayer-tutorial/blob/main/docs/images/f73f1a469.png?raw=true). The box parameters are its dimensions and material. They are defined by the variables `GTFHallWidth`, `GTFHallHeight`, and `GTFHallLength`. Notice how parameters are prefixed with the corresponding object name, `GTFHall`. This naming convention is always used in CombLayer: the object name is followed by parameter name. This makes it easy to associate objects with their parameters. All parameters are listed at the beginning of the `gtf1.inp` file - open the file and find them there.
 
-It is possible to hard-code a parameter value in the source code (the variables file) or temporarily set it via command-line arguments.
+It is possible to hard-code a parameter value in the source code (see [the variables file](https://github.com/SAnsell/CombLayer/blob/f73f1a469084e4889840e9c8eed994329813173a/Model/MaxIV/GunTestFacility/gtfVariables.cxx#L52)) or temporarily set it via command-line arguments.
 For example, let's change the box material to copper:
 ```
 ./maxiv -defaultConfig Single GunTestFacility -v GTFHallMainMat Copper -fluka gtf
