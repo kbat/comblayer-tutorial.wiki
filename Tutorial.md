@@ -12,7 +12,17 @@ maxiv -defaultConfig Single GunTestFacility -fluka a
 ```
 The command creates a FLUKA input file `a1.inp`.
 
-1. Our development starts with this [initial commit](https://github.com/SAnsell/CombLayer/commit/f73f1a469?w=1), where the `.h` and `.cxx` files were created with the [cl-paster](https://github.com/kbat/mc-tools/blob/master/mctools/common/CombLayer/paster/cl-paster.py) tool:
+1. Our development starts with [this commit](https://github.com/SAnsell/CombLayer/commit/f73f1a469?w=1). Check it out, compile the code and generate the model that corresponds to this commit:
+```
+git checkout f73f1a469
+./CMake.pl -O
+cmake .
+make maxiv
+./maxiv -defaultConfig Single GunTestFacility -fluka a
+```
+We recommend that you follow each step by reviewing the changes in each commit, checking it out, generating the input file, and examining the geometry.
+
+In this commit, the `.h` and `.cxx` files were created with the [cl-paster](https://github.com/kbat/mc-tools/blob/master/mctools/common/CombLayer/paster/cl-paster.py) tool:
 ```
 cl-paster -model Model/MaxIV/Linac -namespace xraySystem -m "Gun Test Facility building" -t Default GunTestFacilityHall
 ```
