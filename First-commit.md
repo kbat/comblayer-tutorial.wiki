@@ -35,5 +35,3 @@ For example, let's change the box material to copper:
 ```
 ./maxiv -defaultConfig Single GunTestFacility -v GTFHallMainMat Copper -fluka gtf
 ```
-
-2. In the [next commit](https://github.com/SAnsell/CombLayer/commit/ec2f43414?w=1), we give these variables the `mainRoom` prefix since we are going to build a room that we will call `MainRoom`. In the [variables file](https://github.com/SAnsell/CombLayer/commit/ec2f43414?w=1#diff-8ce66317020003dce592026b9440641d7c30a3610f8b223d2f9feb6bc2879553) we use dummy dimensions of 10 cm.
