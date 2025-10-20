@@ -28,6 +28,12 @@ cl-paster -model Model/MaxIV/Linac -namespace xraySystem -m "Gun Test Facility b
 ```
 That commit also includes some minor manual edits that are not important for this tutorial.
 
-At this stage, the `GunTestFacility` class defines only one region - a rectangular parallelepiped located in the centre of the coordinate system. Located it in Flair and note that this region is called `GTFHall` as shown in this screenshot.
+At this stage, the `GunTestFacility` class defines only one region - a 10x10x10 cm3 box located in the centre of the coordinate system. Located it in Flair and note that this region is called `GTFHall` as shown in [this screenshot](https://github.com/kbat/comblayer-tutorial/blob/main/docs/images/f73f1a469.png?raw=true). The box parameters are its dimensions and material. They are defined by the variables `GTFHallWidth`, `GTFHallHeight`, and `GTFHallLength`. Notice how parameters are prefixed with the corresponding object name, `GTFHall`. This naming convention is always used in CombLayer: the object name is followed by parameter name. This makes it easy to associate objects with their parameters. All parameters are listed at the beginning of the `gtf1.inp` file - open the file and find them there.
+
+It is possible to hard-code a parameter value in the source code (the variables file) or temporarily set it via command-line arguments.
+For example, let's change the box material to copper:
+```
+./maxiv -defaultConfig Single GunTestFacility -v GTFHallMainMat Copper -fluka gtf
+```
 
 2. In the [next commit](https://github.com/SAnsell/CombLayer/commit/ec2f43414?w=1), we give these variables the `mainRoom` prefix since we are going to build a room that we will call `MainRoom`. In the [variables file](https://github.com/SAnsell/CombLayer/commit/ec2f43414?w=1#diff-8ce66317020003dce592026b9440641d7c30a3610f8b223d2f9feb6bc2879553) we use dummy dimensions of 10 cm.
