@@ -1,5 +1,5 @@
 In this tutorial, we will build the geometry of an electron gun test facility.
-This facility consists of a short electron accelerator with a detector setup. The accelerator is housed in a room with thick concrete walls that provide radiation shielding.
+This facility consists of a short electron accelerator with a detector setup. The accelerator is housed in a room with thick concrete walls that provide radiation shielding. A top view of the final geometry is shown [here](https://github.com/kbat/comblayer-tutorial/blob/main/docs/images/top-view-final.png?raw=true) (there are also several smaller rooms and another floor, but the screenshot shows the main part with the beamline).
 
 We will work in the [GunTestFacility](https://github.com/SAnsell/CombLayer/tree/GunTestFacility) branch.
 The executable used to generate the model is called `maxiv`. To compile it, we first generate the `CMake` configuration files by running `CMake.pl -O`, then run `cmake .`, and finally compile the executable with `make maxiv`. Obviously, we only need to run `cmake` when adding or removing source files from the project.
