@@ -11,4 +11,4 @@ where the component name (`keyName`) is `GTFHall`. The same component can be use
 voidMat=ModelSupport::EvalDefMat(Control,keyName+"VoidMat","Void");
 ```
 Normally the vacuum material is `Void`, but sometimes (e.g. for ozone production estimation) it needs to have a realistic air composition.
-Notice that `Void` is used as a default value if `VoidMat` is not set.
+[Notice](https://github.com/SAnsell/CombLayer/blob/ba8e7de7ef9c5ab881bebe681f770382741755fc/Model/MaxIV/GunTestFacility/GunTestFacilityHall.cxx#L145) that `Void` is used as a default value if `VoidMat` is not set.
