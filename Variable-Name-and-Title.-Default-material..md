@@ -16,3 +16,6 @@ Normally the vacuum material is `Void`, but sometimes (e.g. for ozone production
 [Notice](https://github.com/SAnsell/CombLayer/blob/ba8e7de7ef9c5ab881bebe681f770382741755fc/Model/MaxIV/GunTestFacility/GunTestFacilityHall.cxx#L145) that `Void` is used as a default value if `VoidMat` is not set.
 
 ## Back walls (4)
+Commit [8b5cc76a4](https://github.com/SAnsell/CombLayer/commit/8b5cc76a4?w=1) adds two cells for back walls and reorders some `#include` directives.
+* We rename `MainCell` to `MainRoom` since our geometry will have several rooms.
+* [Notice](https://github.com/SAnsell/CombLayer/blob/8b5cc76a4381c5cb7a851b9e2afb30fe6dddda9a/Model/MaxIV/GunTestFacility/GunTestFacilityHall.cxx#L173) that planes 11 and 14 are built with respect to planes 1 and 4, at a `backWallThick` distance.
