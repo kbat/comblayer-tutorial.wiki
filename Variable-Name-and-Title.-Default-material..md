@@ -6,7 +6,7 @@ mainRoomLength=Control.EvalVar<double>(keyName+"MainRoomLength");
 ```
 where the component name (`keyName`) is `GTFHall`. The same component can be used in another geometry, and then its variables will be prefixed with a different `keyName` value.
 
-3. Commit [ec2f43414](https://github.com/SAnsell/CombLayer/commit/ec2f43414?w=1) adds a new variable, `voidMat`, which defines the material of the vacuum:
+3. Commit [ba8e7de7e](https://github.com/SAnsell/CombLayer/commit/ba8e7de7e?w=1) adds a new variable, `voidMat`, which defines the material of the vacuum:
 ```
 voidMat=ModelSupport::EvalDefMat(Control,keyName+"VoidMat","Void");
 ```
